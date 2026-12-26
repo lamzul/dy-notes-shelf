@@ -1,0 +1,35 @@
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#1a1a1a;font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:18px 16px 60px}
+a{color:#1a1a1a;text-decoration:none}
+h1{font-size:22px;line-height:1.4;margin:10px 0 6px}
+.meta{font-size:13px;color:#666;margin-bottom:14px}
+.back{display:inline-block;font-size:14px;color:#666;padding:6px 0}
+.resume{border:2px solid #1a1a1a;border-radius:10px;padding:14px;margin:16px 0}
+.resume .k{font-size:13px;color:#666}
+.resume .t{font-size:17px;font-weight:700;margin:4px 0 8px;line-height:1.4}
+.resume a{display:inline-block;background:#1a1a1a;color:#fff;padding:9px 14px;border-radius:8px;font-size:15px}
+.card{border:1px solid #d8d8d8;border-radius:12px;padding:14px;margin:12px 0;display:block}
+.card .n{font-size:17px;font-weight:700}
+.card .m{font-size:13px;color:#666;margin-top:6px}
+.bar{height:6px;background:#eee;border-radius:3px;margin-top:10px;overflow:hidden}
+.bar i{display:block;height:100%;background:#1a1a1a}
+.vbtn{display:block;text-align:center;border:2px solid #1a1a1a;border-radius:10px;padding:12px;font-weight:700;margin:14px 0 6px;font-size:16px}
+article{font-size:17px;line-height:1.85;margin-top:8px}
+article h2{font-size:18px;margin:26px 0 10px;padding-left:9px;border-left:4px solid #1a1a1a}
+article h3{font-size:16px;margin:18px 0 8px;color:#333}
+article p{margin:0 0 14px}
+article blockquote{margin:0 0 14px;padding:10px 14px;background:#f6f6f6;border-left:3px solid #bbb;border-radius:0 6px 6px 0;color:#333;font-size:16px}
+article ul,article ol{margin:0 0 14px;padding-left:22px}
+article li{margin:6px 0}
+.item{display:block;border-bottom:1px solid #ececec;padding:12px 2px}
+.item .t{font-size:15.5px;line-height:1.5}
+.item .m{font-size:12.5px;color:#888;margin-top:4px}
+.done{color:#999}
+.done .t{text-decoration:none}
+.tag{display:inline-block;font-size:11px;border:1px solid #ccc;border-radius:4px;padding:1px 5px;color:#888;margin-left:6px;vertical-align:1px}
+.nav{display:flex;gap:10px;margin-top:22px}
+.nav button{flex:1;font:inherit;font-size:15px;padding:12px;border:2px solid #1a1a1a;background:#fff;border-radius:10px;font-weight:700}
+.nav button.primary{background:#1a1a1a;color:#fff}
+.footnote{font-size:12.5px;color:#999;margin-top:26px;line-height:1.7}
