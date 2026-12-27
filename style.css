@@ -33,3 +33,12 @@ article li{margin:6px 0}
 .nav button{flex:1;font:inherit;font-size:15px;padding:12px;border:2px solid #1a1a1a;background:#fff;border-radius:10px;font-weight:700}
 .nav button.primary{background:#1a1a1a;color:#fff}
 .footnote{font-size:12.5px;color:#999;margin-top:26px;line-height:1.7}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0 8px}
+.tools button{font:inherit;font-size:14px;padding:8px 12px;border:2px solid #1a1a1a;background:#1a1a1a;color:#fff;border-radius:8px;font-weight:700}
+.tools label{font-size:14px;white-space:nowrap}
+#q{font:inherit;font-size:14px;padding:8px 10px;border:1px solid #aaa;border-radius:8px;flex:1;min-width:110px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px}
+.chips a{display:inline-block;border:1px solid #1a1a1a;border-radius:6px;padding:3px 7px;font-size:13px}
+.chunk{scroll-margin-top:8px}
+.chunkhead{font-size:13px;color:#888;border-top:2px solid #1a1a1a;padding:12px 0 2px;margin-top:8px}
+.no{color:#999;font-size:12px;margin-right:4px}
