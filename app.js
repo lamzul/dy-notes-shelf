@@ -22,7 +22,7 @@ function paint(){
       '</div><a href="articles/'+o.last.id+'.html">接着看 →</a>';
   }else if(r){ r.style.display='none'; }
   var s=document.getElementById('sum');
-  if(s) s.textContent='已读 '+read.length+' / 556';
+  if(s) s.textContent='已读 '+read.length+' / 562';
 }
 document.addEventListener('DOMContentLoaded',function(){
   paint();
